@@ -1,0 +1,92 @@
+body {
+   font-family: "Courier New", Courier, monospace;
+   background: #f9f9f9;
+   color: #333;
+   margin: 0;
+}
+
+/* HEADER */
+header {
+   background: #a74c93;
+   color: white;
+   padding: 20px;
+   text-align: center;
+}
+
+header h1 {
+   font-family: "Georgia", serif;
+   letter-spacing: 2px;
+   text-transform: uppercase;
+}
+
+/* SECTION */
+section {
+   padding: 20px;
+   max-width: 900px;
+   margin: auto;
+}
+
+/* PROFILE */
+.profile {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+
+.profile img {
+   width: 100px;
+   border-radius: 50%;
+}
+
+/* NAME */
+.name {
+   font-family: "Georgia", serif;
+}
+
+/* TITLES */
+h2 {
+   font-family: "Georgia", serif;
+   border-bottom: 2px solid #a74c93;
+   padding-bottom: 5px;
+   margin-top: 30px;
+}
+
+/* SKILLS */
+.skills span {
+   background: #eee;
+   padding: 5px 10px;
+   margin: 5px;
+   display: inline-block;
+   border-radius: 5px;
+}
+
+/* EDUCATION */
+.edu-entry {
+   margin-bottom: 15px;
+   line-height: 1.6;
+}
+
+/* BUTTON */
+.btn {
+   display: inline-block;
+   margin-top: 20px;
+   padding: 10px 20px;
+   background: #a74c93;
+   color: white;
+   text-decoration: none;
+   border-radius: 5px;
+   transition: 0.3s;
+}
+
+.btn:hover {
+   background: #7a2f6c;
+}
+
+/* FOOTER */
+footer {
+   text-align: center;
+   padding: 20px;
+   background: #a74c93;
+   color: white;
+   margin-top: 40px;
+}
